@@ -1,0 +1,11 @@
+{
+  "name": "delivery-kit",
+  "version": "0.1.0",
+  "description": "Spec-first development, architecture decision records, and safe data migrations",
+  "author": {
+    "name": "Rodolfo Reina Figueroa"
+  },
+  "repository": "https://github.com/rodolforeinafigueroa/claude-delivery-kit",
+  "license": "MIT",
+  "keywords": ["spec-driven-development", "adr", "data-migration", "tech-lead"]
+}
