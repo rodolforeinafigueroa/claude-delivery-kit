@@ -1,0 +1,14 @@
+{
+  "name": "rodolforeina-plugins",
+  "description": "Claude Code plugins for disciplined, AI-native software delivery",
+  "owner": {
+    "name": "Rodolfo Reina Figueroa"
+  },
+  "plugins": [
+    {
+      "name": "delivery-kit",
+      "source": "./plugins/delivery-kit",
+      "description": "Spec-first development, architecture decision records, and safe data migrations"
+    }
+  ]
+}
